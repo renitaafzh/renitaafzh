@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on: Data analytics projects (cleaning, SQL, and Power BI dashboards) and preparing my undergraduate thesis proposal in Information Systems.<br><br>👯 I’m looking to collaborate on: Entry-level data analytics projects, research, or clean UI/data visualization ideas.<br><br>🤝 I’m looking for help with:<br><br>🌱 I’m currently learning: SQL, Python (pandas), Power BI, and practical data storytelling.<br><br>💬 Ask me about: Information Systems, data cleaning/analysis workflows, or UI/UX & structured documentation.<br><br>⚡ Fun fact: I enjoy turning messy notes or raw data into neat summaries—usually with an iced coffee latte nearby.
+🔭 I’m currently working on: Data analytics projects (cleaning, SQL, and Power BI dashboards) and preparing my undergraduate thesis proposal in Information Systems.<br><br>👯 I’m looking to collaborate on: Entry-level data analytics projects, research, or clean UI/data visualization ideas.<br><br>🌱 I’m currently learning: SQL, Python (pandas), Power BI, and practical data storytelling.<br><br>💬 Ask me about: Information Systems, data cleaning/analysis workflows, or UI/UX & structured documentation.<br><br>⚡ Fun fact: I enjoy turning messy notes or raw data into neat summaries—usually with an iced coffee latte nearby.
 
 
 ## 🌐 Socials:
